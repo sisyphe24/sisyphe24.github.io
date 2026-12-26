@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>轨智云 · 城市轨道交通AI运营辅助平台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="side">
+  <div class="brand">
+    <div class="brand-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 16V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z" stroke="#fff" stroke-width="1.7"/><path d="M5 11h14M8 21l1.5-2M16 21l-1.5-2M8.5 15.5h.01M15.5 15.5h.01" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><path d="M3 6c1.5-1 3-1 4.5 0M16.5 6c1.5-1 3-1 4.5 0" stroke="#a5f3fc" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </div>
+    <div>
+      <div class="brand-name">轨智云</div>
+      <div class="brand-sub">城轨 AI 运营辅助平台</div>
+    </div>
+  </div>
+  <div class="nav" id="nav">
+    <div class="nav-label">智慧运营</div>
+    <a class="nav-item" href="#/overview" data-r="overview"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="9" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="3" width="7" height="5" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="12" width="7" height="9" rx="1.5" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="16" width="7" height="5" rx="1.5" stroke="currentColor" stroke-width="1.7"/></svg>运营总览</a>
+    <a class="nav-item" href="#/forecast" data-r="forecast"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M3 17l5-6 4 3 5-7 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 21h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>客流预测</a>
+    <a class="nav-item" href="#/dispatch" data-r="dispatch"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="13" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M4 10h16M9 21l1.5-3M15 21l-1.5-3M8.5 13.5h.01M15.5 13.5h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>行车调度</a>
+    <div class="nav-label">安全应急</div>
+    <a class="nav-item" href="#/diagnose" data-r="diagnose"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M14.5 6.5a4 4 0 0 0-5.2 5.2L4 17v3h3l5.3-5.9a4 4 0 0 0 5.2-5.2l-2.6 2.6-2.2-.4-.4-2.2 2.2-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>设备诊断</a>
+    <a class="nav-item" href="#/emergency" data-r="emergency"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 16H3L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9v5M12 17h.01" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>应急处置</a>
+    <div class="nav-label">运营服务</div>
+    <a class="nav-item" href="#/assistant" data-r="assistant"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M4 6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H9l-5 4V6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 9h7M8.5 12.5h4.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>智能客服</a>
+    <a class="nav-item" href="#/energy" data-r="energy"><svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>能耗分析</a>
+  </div>
+  <div class="side-foot"><span class="dot-live"></span>系统运行正常<br>数据更新：2026-12-26<br>v1.0 · 课程设计演示版</div>
+</div>
+
+<div class="main">
+  <header class="topbar">
+    <div>
+      <div class="top-title" id="topTitle">运营总览</div>
+      <div class="top-sub" id="topSub">天津轨道交通 · 全网运行态势一屏掌握</div>
+    </div>
+    <div class="top-right">
+      <span class="date-txt" id="dateTxt"></span>
+      <span id="clock" style="font-variant-numeric:tabular-nums;color:#cfe1f7;font-weight:600"></span>
+      <span class="status-pill"><span class="dot-live" style="margin:0"></span>AI 引擎在线</span>
+    </div>
+  </header>
+  <main class="view" id="view"></main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/part1.js"></script>
+<script src="js/part2.js"></script>
+<script src="js/part3.js"></script>
+<script src="js/part4.js"></script>
+<script src="js/part5.js"></script>
+<script src="js/part6.js"></script>
+<script src="js/part7.js"></script>
+
+</body>
+</html>
