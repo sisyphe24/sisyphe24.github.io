@@ -35,7 +35,7 @@ function renderEnergy(root){
     <div class="kpi"><div class="kpi-label">当前测算日总能耗</div><div class="kpi-val">${(nowKwh/10000).toFixed(1)}<small>万kWh</small></div><div class="kpi-foot">基准 ${(base/10000).toFixed(1)} 万kWh / 日</div></div>
     <div class="kpi"><div class="kpi-label">AI 策略预计日节电</div><div class="kpi-val" style="color:#6ee7b7">${fmt(saving)}<small>kWh</small></div><div class="kpi-foot">节电率 ${(saving/base*100).toFixed(1)}%</div></div>
     <div class="kpi"><div class="kpi-label">预计年节省电费</div><div class="kpi-val">${yearSaveYuan.toFixed(0)}<small>万元</small></div><div class="kpi-foot">按 0.65 元/kWh 计</div></div>
-    <div class="kpi"><div class="kpi-label">预计年减少碳排放</div><div class="kpi-val">${yearSaveYuan.toFixed(0)}<small>吨</small></div><div class="kpi-foot">按 0.58 kgCO₂/kWh 计</div></div>
+    <div class="kpi"><div class="kpi-label">预计年减少碳排放</div><div class="kpi-val">${yearCO2.toFixed(0)}<small>吨</small></div><div class="kpi-foot">按 0.58 kgCO₂/kWh 计</div></div>
   </div>
 
   <div class="en-grid mt16">
@@ -78,4 +78,3 @@ function renderEnergy(root){
   root.querySelector('#enTemp').addEventListener('change',e=>{ state.energy.temp=parseFloat(e.target.value); renderEnergy(root); });
   root.querySelectorAll('.switch').forEach(sw=>sw.addEventListener('click',()=>{ state.energy[sw.dataset.k]=!state.energy[sw.dataset.k]; renderEnergy(root); }));
 }
-
